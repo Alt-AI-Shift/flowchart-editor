@@ -269,7 +269,7 @@
     "notices": "node scripts/notices.mjs"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.12",
     "@types/vscode": "^1.106.0",
     "@vscode/vsce": "^4.1.1",
     "ajv": "^8.17.1",
