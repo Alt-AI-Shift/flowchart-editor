@@ -277,7 +277,7 @@
     "esbuild": "^0.28.2",
     "jspdf": "^4.2.1",
     "ovsx": "^1.4.0",
-    "prettier": "^3.3.0",
+    "prettier": "^3.10.3",
     "svg2pdf.js": "^2.9.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
